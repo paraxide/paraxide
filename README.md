@@ -1,4 +1,4 @@
-# Cybersecurity & Exploit Developer | Web Security
+# Cybersecurity
 
 I build security-focused software for authorized testing, defensive analysis, and secure application development.
 
